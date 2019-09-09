@@ -1,2 +1,5 @@
-'''h
-sdf
+'''js
+function f(){
+var a = 1;
+}
+'''
