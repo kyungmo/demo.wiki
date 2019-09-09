@@ -1,5 +1,0 @@
-
-
-`sdf`
-'''javascript
-function a(){};
